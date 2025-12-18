@@ -1,0 +1,5 @@
+Password strength checker
+Phishing detection tool
+Network vulnerability scanner
+Firewall log analyzer
+Two-factor authentication system
